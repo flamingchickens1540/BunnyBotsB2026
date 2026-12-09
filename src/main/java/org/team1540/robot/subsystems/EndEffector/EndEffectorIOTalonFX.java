@@ -21,14 +21,14 @@ public class EndEffectorIOTalonFX implements EndEffectorIO{
     public EndEffectorIOTalonFX(){
         TalonFXConfiguration endEffectorMotorTalonFXConfig = new TalonFXConfiguration();
         endEffectorMotorTalonFXConfig.CurrentLimits.StatorCurrentLimitEnable = true;
-        endEffectorMotorTalonFXConfig.CurrentLimits.StatorCurrentLimit = EndEffectorConstants.ENDEFFECTOR_STATOR;
+        endEffectorMotorTalonFXConfig.CurrentLimits.StatorCurrentLimit = ENDEFFECTOR_STATOR;
         
-        endEffectorMotorTalonFXConfig.CurrentLimits.SupplyCurrentLimitEnable = true;
-        endEffectorMotorTalonFXConfig.CurrentLimits.SupplyCurrentLimit = EndEffectorConstants.ENDEFFECTOR_SUPPLY;
+        endEffectorMotorTalonFXConfig.CurrentLimits.Supplygit puCurrentLimitEnable = true;
+        endEffectorMotorTalonFXConfig.CurrentLimits.SupplyCurrentLimit = ENDEFFECTOR_SUPPLY;
         
         endEffectorMotorTalonFXConfig.MotorOutput.Inverted =
                 InvertedValue.CounterClockwise_Positive;
-                
+
         endEffectorMotorTalonFXConfig.MotorOutput.NeutralMode = NeutralModeValue.Brake;
         endEffectorMotor.getConfigurator().apply(endEffectorMotorTalonFXConfig);
     }
